@@ -1,0 +1,6 @@
+# firmware and product photo belong to Samsung
+firmware/
+assets/
+release/
+*.exe
+__pycache__/
